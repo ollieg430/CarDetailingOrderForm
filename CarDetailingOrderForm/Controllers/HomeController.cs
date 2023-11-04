@@ -18,7 +18,7 @@ namespace CarDetailingOrderForm.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Ordering()
         {
             return View();
         }
