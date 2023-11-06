@@ -12,5 +12,13 @@ namespace CarDetailingOrderForm.Controllers
         {
             return View(); 
         }
+        public IActionResult exteriorPlanSelecter()
+        {
+            return View();
+        }
+        public IActionResult bothPlanSelecter()
+        {
+            return View();
+        }
     }
 }
