@@ -1,10 +1,30 @@
 ﻿@{
     ViewData["Title"] = "Ordering";
+
 }
 <h1>@ViewData["Title"]</h1>
 
 <p>Please select what cleaning you would like.</p>
 
-<button><a class="btn" asp-action="interiorPlanSelecter">Interior cleaning</a></button>
-<button><a class="btn" asp-action="exteriorPlanSelecter">Exterior cleaning</a> </button>
-<button><a class="btn" asp-action="bothPlanSelecter">Both</a> </button>
+<a asp-action="interiorPlanSelecter" class="btn clickbutton selectButton selectButtonRight">
+    <img src="~/WebsiteImages/steeringwheel.png" />
+    <br>
+    
+        <span>Interior cleaning</span>
+</a>
+<a asp-action="exteriorPlanSelecter" class="btn clickbutton selectButton selectButtonRight">
+    <img src="~/WebsiteImages/wheel.png" />
+    <br>
+    <span>Exterior cleaning</span>
+
+</a>
+<a asp-action="bothPlanSelecter" class="btn clickbutton selectButton selectButtonRight">
+    <img src="~/WebsiteImages/both.png" />
+    <br>
+        <span>Both</span>
+</a>
+
+<br>
+<br>
+
+<button onclick="history.back()" class="clickbutton backButton selectButtonLeft"><span>Back</span></button>

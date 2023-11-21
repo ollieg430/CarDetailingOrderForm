@@ -20,3 +20,105 @@ html {
 body {
   margin-bottom: 60px;
 }
+
+
+.clickbutton {
+    background-color: whitesmoke; /*color set to darker white*/
+    border: none;
+    color: black;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.selectButton:hover {
+    background-color: lightblue;
+}
+/*on hover color is changed to light grey*/
+
+.backButton:hover {
+    background-color: royalblue;
+}
+.backButton:active {
+    background-color: darkblue;
+}
+.selectButton:active {
+    background-color: lightskyblue;
+}
+.backButton {
+    padding: 16px 20px;
+    background-color: dodgerblue;
+    border-radius: 25px;
+}
+
+.selectButton {
+    padding: 10px 8px;
+    background-color: lightcyan;
+    font-size: 20px;
+    border: solid;
+    border-color: lightsteelblue;
+    border-radius: 8px;
+}
+
+
+
+.selectButtonRight span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+    padding-right:25px;
+    text-align:center;
+}
+
+.selectButtonRight span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: 5px;
+    transition: 0.5s;
+    font-size:2.5em;
+    line-height:0.35;
+}
+
+.selectButtonRight:hover span {
+    padding-right: 25px;
+}
+
+.selectButtonRight:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+
+.selectButtonLeft span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+
+.selectButtonLeft span:after {
+    content: '\00ab';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    left: -20px;
+    transition: 0.5s;
+}
+
+.selectButtonLeft:hover span {
+    padding-left: 25px;
+}
+
+.selectButtonLeft:hover span:after {
+    opacity: 1;
+    left: 0;
+}
+
+img{
+    width: 150px;
+    height:auto;
+}
