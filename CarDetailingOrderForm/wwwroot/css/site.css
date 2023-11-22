@@ -122,3 +122,7 @@ img{
     width: 150px;
     height:auto;
 }
+
+.tinyFont{
+    font-size:12px;
+}
